@@ -1,0 +1,429 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff6f8;
+  color: #333;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+.dark-mode {
+  background-color: #2a1e25;
+  color: #fbeff3;
+}
+
+.cv-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  transition: background 0.4s ease;
+}
+
+/* ==== NAME + INFO ==== */
+.cv-header {
+  background: #ffb6c9;
+  padding: 60px 50px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Left: Image */
+.header-left {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #c40067;
+}
+
+/* Right: Text + Buttons */
+.header-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.header-right h1 {
+  font-size: 2.6rem;
+  margin: 0;
+  color: #4b0033;
+}
+
+.header-right h2 {
+  font-size: 1.2rem;
+  margin: 0;
+  color: #7a004f;
+}
+
+/* Info Section */
+.info-list p {
+  margin: 2px 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* ==== BUTTONS ==== */
+.header-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.toggle-btn,
+.download-btn {
+  background: #c40067;        
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.toggle-btn:hover,
+.download-btn:hover {
+  background: #4b0033;        
+  transform: translateY(-3px);
+}
+
+/* ==== DARK MODE BUTTON COLORS ==== */
+.dark-mode .toggle-btn,
+.dark-mode .download-btn {
+  background: #ff8fb3;        
+  color: #3a2733;             
+}
+
+.dark-mode .toggle-btn:hover,
+.dark-mode .download-btn:hover {
+  background: #ffb6c9;        
+  color: #4b0033;
+}
+
+
+/* ==== DARK MODE HEADER ==== */
+.dark-mode .cv-header {
+  background: #3a2733;     
+  border-radius: 18px;
+  transition: background 0.4s ease;
+}
+
+.dark-mode .header-right h1 {
+  color: #ffb6c9;
+}
+
+.dark-mode .header-right h2 {
+  color: #ff8fb3;
+}
+
+.dark-mode .info-list p {
+  color: #f5dce5;
+}
+
+.dark-mode .profile-pic {
+  border-color: #ff8fb3;
+}
+
+
+/* ===== SECTIONS ===== */
+.section {
+  background: #fff;
+  margin: 25px auto;
+  max-width: 850px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.section:hover {
+  transform: translateY(-3px);
+}
+
+.dark-mode .section {
+  background: #1e1e1e;
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.05);
+}
+
+.section-title {
+  color: #e52e71;
+  font-size: 1.4rem;
+  border-left: 5px solid #ff006f;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+/* Skills */
+.skills-category h4 {
+  margin: 10px 0;
+  color: #ff0080;
+}
+
+.skills-list,
+.hobbies-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-item,
+.hobby-item {
+  background: #ffb6c9;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.skill-item:hover,
+.hobby-item:hover {
+  background: #ae144a;
+  color: #fff;
+}
+
+/* Dark Mode */
+.dark-mode .skill-item,
+.dark-mode .hobby-item {
+  background: #d13b74; 
+  color: #fff;
+}
+
+.dark-mode .skill-item:hover,
+.dark-mode .hobby-item:hover {
+  background: #ff6fa5; 
+  color: #fff;
+}
+
+/* ===== Education Section ===== */
+.education-list {
+  list-style: none;  
+  padding: 0;
+  margin: 0;
+}
+
+.education-item {
+  padding: 5px 0;
+  border-bottom: 1px solid #ffc1d3;
+  list-style: none;
+  margin-left: -27px;
+}
+
+.education-item:last-child {
+  border-bottom: none;
+}
+
+.education-item h4 {
+  margin: 0 0 15px;
+  font-size: 1.3rem;
+  color: #e52e71;
+}
+
+.education-item p {
+  margin: 4px 0 9px;
+  color: #1e1e1e;
+  font-weight: 400;
+  line-height: 2px;
+}
+
+.education-item span {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.dark-mode .education-item span {
+  color: #fff;
+}
+
+
+/* ===== Experience Section ===== */
+.exp-item {
+  padding: 5px 0;
+  border-bottom: 1px solid #ffc1d3;
+  text-align: left;
+  line-height: normal;
+}
+
+.exp-item:last-child {
+  border-bottom: none;
+}
+
+/* Job title / role */
+.exp-role {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #e52e71; 
+  margin-bottom: 10px;
+  margin-left: 15px;
+}
+
+/* Company name */
+.exp-item p:first-of-type {
+  margin: 3px 0;
+  color: #444;
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+/* Year */
+.exp-item p:last-of-type {
+  margin: 2px 0;
+  color: #555;
+  font-size: 0.9rem;
+  margin-left: 15px;
+}
+
+/* Highlight certain roles */
+.exp-item.highlight .exp-role {
+  color: #c40067;
+  font-weight: 700;
+}
+
+/* ==== Dark Mode ==== */
+.dark-mode .exp-item p:first-of-type {
+  color: #f5dce5;
+}
+
+.dark-mode .exp-item p:last-of-type {
+  color: #fff;
+}
+
+.dark-mode .exp-role {
+  color: #e52e71;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  background: #ffb6c1;
+  color: #4b0033;
+  border-top: 3px solid #e94b7b;
+}
+
+.dark-mode footer {
+  background: #4b0033;
+  color: #ff8fb3;
+  border-top: 3px solid #ff8fb3;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  .cv-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-section {
+    padding-left: 0;
+  }
+
+  .profile-pic {
+    margin-bottom: 15px;
+  }
+
+  section {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  .cv-container {
+    margin: 20px;
+    border-radius: 15px;
+  }
+
+  .cv-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 20px;
+  }
+
+  .profile-pic {
+    width: 140px;
+    height: 140px;
+    border-width: 3px;
+  }
+
+  .header-right h1 {
+    font-size: 1.8rem;
+  }
+
+  .header-right h2 {
+    font-size: 1rem;
+  }
+
+  .info-list p {
+    font-size: 0.85rem;
+  }
+
+  .header-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .toggle-btn,
+  .download-btn {
+    padding: 8px 18px;
+    font-size: 0.85rem;
+  }
+
+  .section {
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .section-title {
+    font-size: 1.1rem;
+    border-left-width: 4px;
+  }
+
+  .education-item h4,
+  .exp-role {
+    font-size: 1.1rem;
+  }
+
+  .education-item p,
+  .exp-item p {
+    font-size: 0.85rem;
+  }
+
+  .skills-list,
+  .hobbies-list {
+    gap: 6px;
+  }
+
+  .skill-item,
+  .hobby-item {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 15px 0;
+  }
+}
